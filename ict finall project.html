@@ -1,0 +1,334 @@
+<head>
+    <title>ZELAM Fashion</title>
+
+    <!-- Favicon Added -->
+    <link rel="icon" type="image/png" href="c:\Users\iAT\Desktop\ict project\favicon.png">
+    <!-- Or use your own image path like favicon.ico or .jpg -->
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, sans-serif;
+            background-image: url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80");
+            background-size: cover;
+            background-attachment: fixed;
+
+        }
+
+        header {
+            background: rgba(252, 248, 248, 0.885);
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+            color: #b22f6f;
+        }
+
+        nav {
+            background: rgba(255, 255, 255, 0.9);
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            margin: 10px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 5px 10px;
+        }
+
+        nav a.active {
+            background: #b22f6f;
+            color: white;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 6px;
+        }
+
+        h2 {
+            color: #b22f6f;
+            text-align: center;
+        }
+
+        div.gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+        }
+
+        div.gallery-item {
+            margin: 5px;
+            border: 1px solid #ccc;
+            width: 180px;
+        }
+
+        div.gallery-item:hover {
+            border: 1px solid #777;
+        }
+
+        div.gallery-item img {
+            width: 100%;
+            height: auto;
+        }
+
+        div.gallery-item div.desc {
+            padding: 10px;
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+        }
+
+        input,
+        textarea,
+        button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #b22f6f;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.9);
+            margin-top: 20px;
+        }
+    </style>
+
+    <script>
+        function setActive(link) {
+            let links = document.querySelectorAll("nav a");
+            links.forEach(a => a.classList.remove("active"));
+            link.classList.add("active");
+        }
+    </script>
+</head>
+
+<body>
+
+    <header>ZELAM Fashion</header>
+
+    <nav>
+        <a href="#home" onclick="setActive(this)" class="active">Home</a>
+        <a href="#collection" onclick="setActive(this)">Collection</a>
+        <a href="#about" onclick="setActive(this)">About</a>
+        <a href="#contact" onclick="setActive(this)">Contact</a>
+        <a href="#Aror" onclick="setActive(this)">Aror</a>
+    </nav>
+
+    <section id="home" style="padding: 50px 20px; background-color: #f8f8f8;">
+        <div style="max-width: 1200px; margin: auto; text-align: center;">
+            <h2 style="font-size: 36px; font-weight: bold; margin-bottom: 20px;">Welcome to ZELAM Fashion</h2>
+            <p style="font-size: 18px; color: #555; max-width: 800px; margin: 0 auto 40px;">
+                Discover the latest trends in fashion with ZELAM. From chic casuals to elegant evening wear, we bring
+                you exclusive collections designed to make you stand out.
+            </p>
+
+            <!-- Start WOWSlider.com -->
+            <iframe src="wowslider.html"
+                style="width:1024px;height:768px;max-width:100%;overflow:hidden;border:none;padding:0;margin:0 auto;display:block;"
+                marginheight="0" marginwidth="0"></iframe>
+            <!-- End WOWSlider.com -->
+
+            <div style="margin-top: 20px;">
+                <a href="#shop"
+                    style="display: inline-block; padding: 12px 30px; background-color: #ff4081; color: #fff; text-decoration: none; font-weight: bold; border-radius: 5px; margin-right: 15px;">Shop
+                    Now</a>
+                <a href="#about"
+                    style="display: inline-block; padding: 12px 30px; background-color: #333; color: #fff; text-decoration: none; font-weight: bold; border-radius: 5px;">Learn
+                    More</a>
+            </div>
+        </div>
+    </section>
+
+
+    <p style="text-align:center; color:#564545;">
+        ZELAM Fashion provides luxurious fabrics, bridal couture, and designer textiles.
+        Explore our collection of high-quality silks, organza, embroidered fabrics, and custom-made bridal materials.
+    </p>
+    </section>
+
+    <section id="collection">
+        <h2>Our Collection</h2>
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <a target="_blank"
+                    href="c:\Users\iAT\Desktop\ict project\WhatsApp Image 2025-11-21 at 09.23.05_db66826e.jpg">
+                    <img src="c:\Users\iAT\Desktop\ict project\WhatsApp Image 2025-11-21 at 09.23.05_db66826e.jpg"
+                        alt="Luxury Silk"></a>
+                <div class="desc">Luxury Silk</div>
+            </div>
+
+            <div class="gallery-item">
+                <a target="_blank" href="c:\Users\iAT\Desktop\ict project\ae7ec5ba93dd0daa24a02e34c593e5a7.jpg">
+                    <img src="c:\Users\iAT\Desktop\ict project\ae7ec5ba93dd0daa24a02e34c593e5a7.jpg"></a>
+                <div class="desc">Embroidered Fabric</div>
+            </div>
+
+            <div class="gallery-item">
+                <a target="_blank" href="c:\Users\iAT\Desktop\ict project\d80c386e8670597f4b2b41cc2aede22a.jpg">
+                    <img src="c:\Users\iAT\Desktop\ict project\d80c386e8670597f4b2b41cc2aede22a.jpg"
+                        alt="Bridal Net"></a>
+                <div class="desc">Bridal Net</div>
+            </div>
+
+            <div class="gallery-item">
+                <a target="_blank" href="c:\Users\iAT\Desktop\ict project\download.jpg">
+                    <img src="c:\Users\iAT\Desktop\ict project\download.jpg" alt="Velvet Collection"></a>
+                <div class="desc">Velvet Collection</div>
+            </div>
+
+            <div class="gallery-item">
+                <a target="_blank" href="c:\Users\iAT\Desktop\ict project\e874453d9381cf75544a2254c06f49c7.jpg">
+                    <img src="c:\Users\iAT\Desktop\ict project\e874453d9381cf75544a2254c06f49c7.jpg"
+                        alt="Embroidered Velvet"></a>
+                <div class="desc">Embroidered Velvet</div>
+            </div>
+
+            <div class="gallery-item">
+                <a target="_blank" href="c:\Users\iAT\Desktop\ict project\il_fullxfull.7112702665_mfl2.avif">
+                    <img src="c:\Users\iAT\Desktop\ict project\il_fullxfull.7112702665_mfl2.avif"
+                        alt="Luxury Organza"></a>
+                <div class="desc">Luxury Organza</div>
+            </div>
+            <div class="gallery-item">
+                <a target="_blank" href="c:\Users\iAT\Desktop\ict project\images.jpg">
+                    <img src="c:\Users\iAT\Desktop\ict project\images.jpg" alt="Luxury Organza"></a>
+                <div class="desc">Luxury Organza</div>
+            </div>
+
+            <div class="gallery-item">
+                <a target="_blank"
+                    href="c:\Users\iAT\Desktop\ict project\Untitleddesign_14_8d4f4688-4426-4d6b-8071-7dfaac028007.webp">
+                    <img src="c:\Users\iAT\Desktop\ict project\Untitleddesign_14_8d4f4688-4426-4d6b-8071-7dfaac028007.webp"
+                        alt="Luxury "></a>
+                <div class="desc">Luxury Organza</div>
+            </div>
+
+
+        </div>
+
+        <section id="about" style="padding: 60px 20px; background-color: #fff;">
+            <div
+                style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 40px;">
+
+                <!-- Image or illustration -->
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="c:\Users\iAT\Desktop\ict project\WhatsApp Image 2025-11-21 at 09.23.05_db66826e.jpg"
+                        alt="ZELAM Fashion"
+                        style="width: 100%; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+
+                <!-- Text content -->
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="font-size: 36px; font-weight: bold; margin-bottom: 20px; color: #333;">About ZELAM
+                        Fashion</h2>
+                    <p style="font-size: 18px; color: #555; line-height: 1.8; margin-bottom: 20px;">
+                        ZELAM Fashion is your ultimate destination for premium fabrics and exquisite bridal couture.
+                        We are passionate about bringing luxurious, high-quality materials to designers, brides, and
+                        fashion enthusiasts alike.
+                    </p>
+                    <p style="font-size: 18px; color: #555; line-height: 1.8; margin-bottom: 20px;">
+                        Our collections are carefully curated, combining timeless elegance with modern trends.
+                        Whether you are designing a masterpiece or looking for the perfect bridal ensemble, ZELAM
+                        Fashion ensures you get nothing but the best.
+                    </p>
+                    <a href="#shop"
+                        style="display: inline-block; padding: 12px 30px; background-color: #ff4081; color: #fff; text-decoration: none; font-weight: bold; border-radius: 5px;">Explore
+                        Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" style="padding: 60px 20px; background-color: #f8f8f8;">
+            <div style="max-width: 800px; margin: auto; text-align: center;">
+                <h2 style="font-size: 36px; font-weight: bold; margin-bottom: 20px; color: #333;">Get in Touch</h2>
+                <p style="font-size: 18px; color: #555; margin-bottom: 40px;">
+                    Have questions or want to collaborate? Send us a message and our team will get back to you promptly.
+                </p>
+
+                <!-- Contact Form -->
+                <form style="display: flex; flex-direction: column; gap: 20px;">
+                    <input type="text" name="name" placeholder="Your Name"
+                        style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px;" required>
+                    <input type="email" name="email" placeholder="Your Email"
+                        style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px;" required>
+                    <textarea name="message" placeholder="Your Message" rows="6"
+                        style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px;"
+                        required></textarea>
+                    <button type="submit"
+                        style="padding: 14px 30px; background-color: #ff4081; color: #fff; font-size: 16px; font-weight: bold; border: none; border-radius: 5px; cursor: pointer; transition: background 0.3s;">
+                        Send Message
+                    </button>
+                </form>
+
+                <!-- Contact Info (Optional) -->
+                <div style="margin-top: 40px; font-size: 16px; color: #555;">
+                    <p>Email: <a href="mailto:info@zelamfashion.com"
+                            style="color:#ff4081; text-decoration:none;">info@zelamfashion.com</a></p>
+                    <p>Phone: <a href="tel:+1234567890" style="color:#ff4081; text-decoration:none;">+1 234 567 890</a>
+                    </p>
+                    <p>Address: 123 Fashion Street, City, Country</p>
+                </div>
+            </div>
+        </section>
+         <section id="Aror" style="padding: 60px 20px; background-color: #fff;">
+            <div
+                style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 40px;">
+
+                <!-- Image or illustration -->
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="c:\Users\iAT\Desktop\download.jpg"
+                        alt="ZELAM Fashion"
+                        style="width: 100%; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+
+                <!-- Text content -->
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="font-size: 36px; font-weight: bold; margin-bottom: 20px; color: #333;">About ZELAM
+                        Fashion</h2>
+                    <p style="font-size: 18px; color: #555; line-height: 1.8; margin-bottom: 20px;">
+                        The Aror University of Art, Architecture, Design and Heritage established near Sukkur at Rohri bypass N-5 National Highway in the vicinity of ancient historical town of Aror, once the capital of Sindh. Wikipedia
+                        Address: N-5, RCW Rohri
+                        Chancellor: Chief Minister of Sindh
+                    </p>
+                    <p style="font-size: 18px; color: #555; line-height: 1.8; margin-bottom: 20px;">
+                        Our collections are carefully curated, combining timeless elegance with modern trends.
+                        Whether you are designing a masterpiece or looking for the perfect bridal ensemble, ZELAM
+                        Fashion ensures you get nothing but the best.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" style="padding: 60px 20px; background-color: #f8f8f8;">
+            <div style="max-width: 800px; margin: auto; text-align: center;">
+                <h2 style="font-size: 36px; font-weight: bold; margin-bottom: 20px; color: #333;">Get in Touch</h2>
+                <p style="font-size: 18px; color: #555; margin-bottom: 40px;">
+                    Have questions or want to collaborate? Send us a message and our team will get back to you promptly.
+                </p>
+
+
+
+        <footer>
+            © 2025 ZELAM Fashion
+        </footer>
+
+</body>
+
+</html>
